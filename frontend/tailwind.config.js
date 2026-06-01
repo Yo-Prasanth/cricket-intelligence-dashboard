@@ -1,8 +1,8 @@
 /** @type {import('tailwindcss').Config} */
-export default {
+module.exports = {
   content: [
     "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
+    "./src/**/*.{js,ts,jsx,tsx,css}",
   ],
   theme: {
     extend: {
@@ -30,5 +30,5 @@ export default {
       }
     },
   },
-  plugins: [],
+  safelist: [{ pattern: /bg-brand-.*/ }],
 }
